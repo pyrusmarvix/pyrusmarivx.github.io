@@ -1,0 +1,182 @@
+body {
+    padding:0px;
+    margin:0px;
+    font-size:15px;
+    font-family:'centiry gothic', calibri, serif;
+    }
+header{
+    height:100px;
+}
+h1{
+    font-weight:normal;
+       font-size:40px;
+     text-align:center;
+}
+#qui{
+  margin-top:100px;
+}
+footer{
+    width:100%;
+    height:80px;
+    padding-top:40px;
+    text-align:center;
+    background-color:whitesmoke;
+    border-top:2px solid yellow;
+    float:left;
+    padding-left:20px;
+   
+}
+nav li{
+    width:25%;
+    list-style-type:none;
+    float:left;
+  background-color:mediumslateblue;
+  text-align:center;
+}
+
+    
+nav a{
+    width:100%;
+    font-size:10px;
+    display:inline-block;
+    color:black;
+    padding:20px 5px;
+    text-transform:uppercase;
+    text-decoration:none;
+
+    }
+nav ul{
+        margin:0px;
+        padding:0px;
+    }
+    #div1{
+        display:div1;
+        margin:0px auto;
+    }
+    #menu1:hover,.presentation{
+        background-color:khaki;
+        border-top:3px solid black;
+    }
+    #menu2:hover,.Parcours{
+        background-color:mediumseagreen;
+        border-top:3px solid black;
+    }
+    #menu3:hover,.Compétences{
+        background-color:mintcream;
+        border-top:3px solid black;
+    }
+    #menu4:hover,.recommandations{
+        background-color:powderblue;
+        border-top:3px solid black;
+    }
+  nav li:hover a{
+    padding: 15px 30px 22px 0px;
+  }
+    img{
+        width:auto;
+        height: 300px;
+    }
+    #prof,#parcours {
+        text-align:center;
+    }
+  
+  section{
+    width:100%;
+    min-height:200px;
+    padding-bottom:5px;
+    margin-bottom:5px;
+  }
+  .sec{
+    margin:0px 5%;
+  }
+  .parc{
+    margin-left:25px;
+  }
+  .left{
+    float:left;
+    width: 60%;
+  }
+
+.right{
+    float:left;
+    width:40%;
+}
+
+.sousleft,.sousright {
+  height:auto;
+  float:left;
+  width:50%;
+}
+.sous{
+  width:1700px;
+}
+
+.sec::after, .reco::after, .exp::after{
+    content:"";
+    display:table;
+    clear:both;
+}
+.leftexp{
+  float:left;
+  width:45%;
+}
+.rightexp{
+  float:left;
+  width:50%;
+  margin-left:5px;
+}
+
+  .section1{
+    border-top:5px solid black;
+    background-color:lavenderblush;
+    margin-bottom:0px;
+  }
+  .section2{
+    border-top:5px solid black;
+    background-color:mediumturquoise;
+    margin-bottom: 0px;
+  }
+  .natation{
+    border-top:3px solid black;
+    background-color:antiquewhite;
+    margin-bottom:0px;
+  }
+   .velo{
+     border-top:3px solid black;
+    background-color:antiquewhite;
+    margin-bottom:0px;
+  }
+   .escalade{
+     border-top:3px solid black;
+    background-color:antiquewhite;
+    margin-bottom:0px;
+  }
+  .contact{
+    border-top:3px solid black;
+    background-color:beige
+  }
+
+
+
+
+
+
+  @media screen and (max-width:780px){
+    header{
+        height:50px;
+         }
+        h1{
+          font-size:30px;
+          margin:20px 0px 0px 0px;
+        }
+        nav li a{
+            font-size:28px;
+            padding:10px;
+        }
+        nav li:hover a{
+            padding:5px 10px 10px 10px;
+        } 
+  }
+    
+
+       
